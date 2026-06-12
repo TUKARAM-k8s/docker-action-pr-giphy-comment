@@ -1,12 +1,6 @@
 name: PR Giphy Comment
 
 on:
-  workflow_dispatch:
-
-  push:
-    branches:
-      - main
-
   pull_request:
     types:
       - opened
@@ -17,7 +11,7 @@ jobs:
     permissions:
       issues: write
       pull-requests: write
-      
+
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
