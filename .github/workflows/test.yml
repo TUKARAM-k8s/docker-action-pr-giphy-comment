@@ -1,11 +1,15 @@
 name: PR Giphy Comment
 
 on:
+  workflow_dispatch:
+
+  push:
+    branches:
+      - main
+
   pull_request:
     types:
       - opened
-
-  workflow_dispatch:
 
 jobs:
   testing-action:
