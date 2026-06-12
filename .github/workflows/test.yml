@@ -21,3 +21,7 @@ jobs:
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           giphy-api-key: ${{ secrets.GIPHY_API_KEY }}
+
+      - name: echo command
+        run: |
+          echo "Testing Giphy Action"
